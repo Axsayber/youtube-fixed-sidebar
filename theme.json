@@ -1,10 +1,10 @@
 ﻿{
   "version": "1.0.4",
   "id": "youtube-fixed-sidebar",
-  "name": "YouTube Sticky Sidebar",
+  "name": "Youtube Fixed Sidebar",
   "description": "Pins the YouTube watch-page sidebar (#secondary-inner) to the left at full height. Scoped strictly to youtube.com.",
   "style": {
-    "content": "youtube-sticky-sidebar.user.css"
+    "content": "youtube-fixed-sidebar.user.css"
   },
   "homepage": "https://github.com/Axsayber/youtube-fixed-sidebar",
   "readme": "https://raw.githubusercontent.com/Axsayber/youtube-fixed-sidebar/main/README.md",
@@ -18,4 +18,5 @@
   "updatedAt": "2026-12-21",
   "fork": ["zen"]
 }
+
 
