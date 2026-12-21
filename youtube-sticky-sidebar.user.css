@@ -1,0 +1,23 @@
+/* ==UserStyle==
+@name           YouTube Sticky Sidebar
+@namespace      github.com/Axsayber/youtube-sticky-sidebar
+@version        1.0.3
+@description    Pins the YouTube sidebar (#secondary-inner) to the left at full height. Works only on youtube.com.
+@author         Axsayber
+@license        MIT
+==/UserStyle== */
+
+/* Scoped strictly to YouTube — no effect on any other site */
+@-moz-document domain("youtube.com") {
+    #secondary-inner {
+        position: fixed;
+        left: 0;
+        right: auto;
+        top: 0;
+        width: 28vw;
+        max-width: none;
+        height: calc(100vh - 10px);
+        overflow-y: auto;
+        z-index: 10;
+    }
+}
