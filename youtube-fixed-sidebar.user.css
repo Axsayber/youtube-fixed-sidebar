@@ -1,7 +1,7 @@
 ﻿/* ==UserStyle==
 @name           Youtube Fixed Sidebar
 @namespace      github.com/Axsayber/youtube-fixed-sidebar
-@version        1.0.4
+@version        1.0.5
 @description    Pins the YouTube sidebar (#secondary-inner) to the left at full height. Works only on youtube.com.
 @author         Axsayber
 @license        MIT
@@ -21,4 +21,5 @@
         z-index: 10;
     }
 }
+
 
