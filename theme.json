@@ -1,6 +1,6 @@
-{
-  "version": "1.0.3",
-  "id": "youtube-sticky-sidebar",
+﻿{
+  "version": "1.0.4",
+  "id": "youtube-fixed-sidebar",
   "name": "YouTube Sticky Sidebar",
   "description": "Pins the YouTube watch-page sidebar (#secondary-inner) to the left at full height. Scoped strictly to youtube.com.",
   "style": {
