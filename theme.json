@@ -6,8 +6,8 @@
   "style": {
     "content": "youtube-sticky-sidebar.user.css"
   },
-  "homepage": "https://github.com/Axsayber/youtube-sticky-sidebar",
-  "readme": "https://raw.githubusercontent.com/Axsayber/youtube-sticky-sidebar/main/README.md",
+  "homepage": "https://github.com/Axsayber/youtube-fixed-sidebar",
+  "readme": "https://raw.githubusercontent.com/Axsayber/youtube-fixed-sidebar/main/README.md",
   "author": "Axsayber",
   "tags": [
     "YouTube",
@@ -18,3 +18,4 @@
   "updatedAt": "2026-12-21",
   "fork": ["zen"]
 }
+

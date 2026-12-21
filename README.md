@@ -8,7 +8,7 @@ A tiny userscript-style CSS that pins the YouTube watch-page sidebar (`#secondar
 
 1. Install [Stylus](https://add0n.com/stylus.html) for your Firefox-based browser.
 2. Click the Stylus icon â†’ **Manage** â†’ **Write new style**, or install directly from the raw file:
-   `https://raw.githubusercontent.com/Axsayber/youtube-sticky-sidebar/main/youtube-sticky-sidebar.user.css`
+   `https://raw.githubusercontent.com/Axsayber/youtube-fixed-sidebar/main/youtube-sticky-sidebar.user.css`
 
 ## Install (Sine / userContent.css)
 
@@ -25,3 +25,4 @@ Copy the contents of `youtube-sticky-sidebar.user.css` into your content CSS (e.
 ## License
 
 MIT Â© Axsayber
+
