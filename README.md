@@ -1,5 +1,7 @@
 ﻿# Youtube Fixed Sidebar
 
+![How it works](docs/yfs-how-it-works.png)
+
 A tiny UserCSS that keeps the YouTube watch-page sidebar (`#secondary-inner`) fixed at its natural position with full height, so related videos stay visible while scrolling.
 
 **Works only on `youtube.com`** — all rules are wrapped in `@-moz-document domain("youtube.com")`, so no other site is affected. Uses `!important` and an elevated selector to win against YouTube's split-scroll layout.
