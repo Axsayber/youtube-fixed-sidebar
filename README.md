@@ -1,6 +1,6 @@
 ﻿# Youtube Fixed Sidebar
 
-A tiny UserCSS that pins the YouTube watch-page sidebar (`#secondary-inner`) to the left edge at full height, so related videos stay visible while scrolling.
+A tiny UserCSS that keeps the YouTube watch-page sidebar (`#secondary-inner`) fixed at its natural position with full height, so related videos stay visible while scrolling.
 
 **Works only on `youtube.com`** — all rules are wrapped in `@-moz-document domain("youtube.com")`, so no other site is affected. Uses `!important` and an elevated selector to win against YouTube's split-scroll layout.
 
@@ -26,6 +26,7 @@ Copy the contents of `youtube-fixed-sidebar.user.css` into your content CSS and 
 
 ## Changelog
 
+- **1.0.7** — sidebar now stays at its natural position (`left/top: auto`) instead of being pinned to the corner; keeps fixed height and own scrollbar
 - **1.0.6** — `!important` + specificity to beat YouTube split-scroll layout; single clean UserCSS header (fixes global application bug)
 - **1.0.5** — fixed namespace
 - **1.0.3** — scoped strictly to youtube.com

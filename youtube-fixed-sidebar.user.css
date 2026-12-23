@@ -1,8 +1,8 @@
 ﻿/* ==UserStyle==
 @name           Youtube Fixed Sidebar
 @namespace      github.com/Axsayber/youtube-fixed-sidebar
-@version        1.0.6
-@description    Pins the YouTube watch-page sidebar (#secondary-inner) to the left at full height. Works only on youtube.com. Beats YouTube split-scroll layout via !important.
+@version        1.0.7
+@description    Keeps the YouTube watch-page sidebar (#secondary-inner) fixed at its natural position with full height. Works only on youtube.com. Beats YouTube split-scroll layout via !important.
 @author         Axsayber
 ==/UserStyle== */
 
@@ -12,9 +12,9 @@
     #secondary-inner.ytd-watch-flexy,
     #secondary-inner {
         position: fixed !important;
-        left: 0 !important;
+        left: auto !important;
         right: auto !important;
-        top: 0 !important;
+        top: auto !important;
         width: 28vw !important;
         max-width: none !important;
         height: calc(100vh - 10px) !important;
